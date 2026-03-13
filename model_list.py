@@ -2,7 +2,7 @@ import google.generativeai as genai
 import os
 
 # Configure your key
-genai.configure(api_key="AIzaSyDJyR6AhNbv9MLLtK8HfG4wOftmvCbKMSA")
+genai.configure(api_key="")
 
 # List all available models
 for m in genai.list_models():
